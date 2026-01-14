@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+/* start header section */
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 22px 12px;
+    background-color:black;
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+}
+.logo{
+    font-size: 40px;
+    font-weight: 600;
+    color: white;
+    transition: 0.3s ease;
+    padding: 50px;
+}
+.logo:hover{
+    color: orangered;
+    text-shadow: 0 0 25px orangered,
+                 0 0 50px orangered;
+    transform: scale(1.1); 
+               
+}
+span{
+    color: orangered;
+    font-size: 45px;
+}
+.navbar a{
+    color: white;
+    
+}
+.demo2 .navbar a{
+    margin: 40px;
+    font-size: 21px;
+}
+.demo2 .navbar a:hover{
+    color: orangered;
+    text-shadow: 0 0 25px orangered,
+                 0 0 50px orangered;
+    
+    border-bottom: 2px solid orangered;
+}
+.demo3 button {
+    margin: 0px 50px;
+    font-size: 16px;
+    padding: 10px 28px;
+    border-radius: 8px; 
+    background-color: white;
+    text-shadow: 0 0 25px orangered,
+                 0 0 50px orangered;
+                 letter-spacing: 1px;
+    transition: 0.3s ease;                 
+}
+    
+         
+
+.demo3 button a{
+    color: black;
+    font-weight: 500;
+}
+
+.demo3 button:hover{
+    background-color: orangered;
+    box-shadow: 0 0 25px orangered,
+                 0 0 50px orangered;
+}
+
+
+
+
+
+.latest1 h2{
+    margin-top: 130px;
+    text-align: center;
+    font-size: 40px;
+}
+
+.latest2{
+    
+}
+.latest2 form{
+    text-align: center;
+    margin-top: 10px;
+    
+    
+}
+.latest2 form input{
+    padding: 10px 100px;
+    margin-top: 30px;
+    background-color:whitesmoke;
+    font-size: 18px;
+    border-radius: 7px;
+    
+    
+}
+
+.latest2 form textarea{
+    margin-top: 30px;
+    border-radius: 7px;
+     
+}
+
+input::placeholder{
+    font-size: 18px; 
+    padding-right: 50px; 
+   
+}
+
+form textarea{
+    padding-left: 10px;
+    background-color:whitesmoke;
+    
+}
+textarea::placeholder{
+    font-size: 18px;  
+    
+   
+}
+
+button{
+    padding: 5px 10px;
+    font: 18px;
+    font-weight: 500;
+    margin-top: 10px;
+    border-radius: 7px;
+    background-color: transparent;
+}
+button a{
+    color: red;
+}
+/* media mobile */
+
+@media (max-width: 576px){
+    .header{
+        flex-direction: column;
+        padding: 15px;
+        /* position: static; */
+       
+        
+    }
+    .logo{
+        
+        padding: 10px;
+    }
+    .demo1 a{
+        font-size: 40px;
+       
+        
+    }
+    
+    .demo2 .navbar a{
+        margin: 10px;
+        font-size: 16px;
+    }
+    .demo2{
+        display: none;
+    }
+    .demo3{
+        margin-top: 10px;
+    }
+    input{
+        width: 90%;
+    }
+    textarea{
+        width: 90%;
+    }
+   
+
+}
+@media (max-width: 992px) {
+
+    /* HEADER */
+    .logo{
+        font-size: 32px;
+        padding: 20px;
+    }
+
+   .navbar{
+    display: none;
+   }
+    
+}   
+@media (max-width: 1024px){
+    .navbar{
+        display: none;
+    }
+}  

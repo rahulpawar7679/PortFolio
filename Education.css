@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family:"Funnel Display", sans-serif;
+    
+}
+
+/* start header section */
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 22px 12px;
+    background-color:black;
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+}
+.logo{
+    font-size: 40px;
+    font-weight: 600;
+    color: white;
+    transition: 0.3s ease;
+    padding: 50px;
+}
+.logo:hover{
+    color: orangered;
+    text-shadow: 0 0 25px orangered,
+                 0 0 50px orangered;
+    transform: scale(1.1); 
+               
+}
+span{
+    color: orangered;
+    font-size: 45px;
+}
+.navbar a{
+    color: white;
+    
+}
+.demo2 .navbar a{
+    margin: 40px;
+    font-size: 21px;
+}
+.demo2 .navbar a:hover{
+    color: orangered;
+    text-shadow: 0 0 25px orangered,
+                 0 0 50px orangered;
+    
+    border-bottom: 2px solid orangered;
+}
+.demo3 button {
+    margin: 0px 50px;
+    font-size: 16px;
+    padding: 10px 28px;
+    border-radius: 8px; 
+    background-color: white;
+    text-shadow: 0 0 25px orangered,
+                 0 0 50px orangered;
+                 letter-spacing: 1px;
+    transition: 0.3s ease; 
+    cursor: pointer;                
+}
+    
+         
+
+.demo3 button a{
+    color: black;
+    font-weight: 500;
+    
+    
+}
+
+.demo3 button:hover{
+    background-color: orangered;
+    box-shadow: 0 0 25px orangered,
+                 0 0 50px orangered;
+}
+
+
+.education{
+    background-color: red;
+}
+.dam{
+    width: 80%;
+    background-color: red;
+}
